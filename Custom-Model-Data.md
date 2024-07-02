@@ -1,3 +1,3 @@
 Minecraft supports adding Custom Model Data to various blocks and items. It would look strange if these custom blocks had the same descriptions as normal blocks, so Item Descriptions supports custom descriptions for these items. Assuming you've set the value of CustomRolePlayData to 1, you would add the following entry to your resource pack's language file (en_us.json for English U.S.).
 
-"lore.custommodeldata:1": "A mysterious block with Custom Model Data."
+`"lore.custommodeldata:1": "A mysterious block with Custom Model Data."`
