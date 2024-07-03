@@ -2,8 +2,12 @@ Minecraft supports adding [Custom Model Data](https://www.planetminecraft.com/fo
 
 Assuming you've set the value of a Carved Pumpkin's Custom Model Data to 1, you would add the following entry to your resource pack's language file (`en_us.json` for English U.S.).
 
-`"lore.minecraft.carved_pumpkin.custommodeldata.1": "Hello!",`
+```json
+"lore.minecraft.carved_pumpkin.custommodeldata.1": "Hello!",
+```
 
 For other items, it would follows a similar convention.
 
-`"lore.<item's namespace>.<item id>.custommodeldata.<value of custom model data>": "<Description here!>",`
+```json
+"lore.<item's namespace>.<item id>.custommodeldata.<value of custom model data>": "<Description here!>",
+```
