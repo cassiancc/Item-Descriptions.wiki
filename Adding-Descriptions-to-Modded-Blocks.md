@@ -2,7 +2,7 @@ By default, the mod provides descriptions for all Vanilla Minecraft items - incl
 
 `"lore.<namespace>.<your_item_here>". "A mysterious modded block."`
 
-For example, if I wanted to add a description to Cobblestone Bricks from [Pyrite](https://modrinth.com/mod/pyrite), I would add the following entry to Pyrite's language file.
+For example, if I wanted to add a description to Cobblestone Bricks from [Pyrite](https://modrinth.com/mod/pyrite), I would add the following entry to [Pyrite's language file](https://github.com/cassiancc/Pyrite/blob/1.20.1/common/src/main/resources/assets/pyrite/lang/en_us.json).
 
 `"lore.pyrite.cobblestone_bricks". "A variant of Cobblestone that has been carved into Bricks. Useful for early game builds!"`
 
