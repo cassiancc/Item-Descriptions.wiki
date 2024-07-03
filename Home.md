@@ -1,3 +1,6 @@
 Welcome to the wiki for Item Descriptions! This mod adds a unique description tooltip to all items, alongside support for modded items through generic descriptions and resource packs.
 
 By default, all vanilla items are supported, but if you want to add more descriptions to modded blocks, or get started with custom descriptions, this is where to be!
+
+- [Adding Descriptions to Modded Blocks](https://github.com/cassiancc/Item-Descriptions/wiki/Adding-Descriptions-to-Modded-Blocks) covers what to do to add support for Item Descriptions to your mod.
+- [Custom Model Data](https://github.com/cassiancc/Item-Descriptions/wiki/Custom-Model-Data) covers what to do to add Item Descriptions to items with [Custom Model Data](https://www.planetminecraft.com/forums/communities/texturing/new-1-14-custom-item-models-tuto-578834/).
