@@ -6,7 +6,7 @@ Assuming you've set the value of a Carved Pumpkin's Custom Model Data to 1, you 
 "lore.minecraft.carved_pumpkin.custommodeldata.1": "Hello!",
 ```
 
-For other items, it would follows a similar convention.
+For other items, you would use a similar description.
 
 ```json
 "lore.<item_namespace>.<item_id>.custommodeldata.<value_of_custom_model_data>": "<Description here!>",
