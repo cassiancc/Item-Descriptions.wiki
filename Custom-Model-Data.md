@@ -9,5 +9,5 @@ Assuming you've set the value of a Carved Pumpkin's Custom Model Data to 1, you 
 For other items, it would follows a similar convention.
 
 ```json
-"lore.<item's namespace>.<item id>.custommodeldata.<value of custom model data>": "<Description here!>",
+"lore.<item_namespace>.<item_id>.custommodeldata.<value_of_custom_model_data>": "<Description here!>",
 ```
