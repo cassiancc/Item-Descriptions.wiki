@@ -7,7 +7,7 @@ By default, the mod provides descriptions for all Vanilla Minecraft entities as 
 For example, if I wanted to add a description to Chaos Pawns from [Infinite Dimensions](https://modrinth.com/mod/infinite-dimensions), I would add the following entry to [Infinite Dimensions's language file](https://github.com/cassiancc/ProjectInfinity/blob/master/src/main/resources/assets/infinity/lang/en_us.json).
 
 ```json
-"lore.infinity.chaos_pawn": "This neutral mob spawns in Infinity Portals. It will randomly drop any item when killed."
+"entity.infinity.chaos_pawn.description": "This neutral mob spawns in Infinity Portals. It will randomly drop any item when killed."
 ```
 
 When adding new tooltips, its recommended to keep them two sentences or less to match the ones present in the original mod.
