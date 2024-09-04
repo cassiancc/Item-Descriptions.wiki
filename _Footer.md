@@ -1,1 +1,1 @@
-Item Descriptions is available soon for Minecraft Fabric and NeoForge 1.21 on [Modrinth](https://modrinth.com/mod/item-descriptions).
+Item Descriptions is available for Minecraft Fabric and NeoForge 1.21 on [Modrinth](https://modrinth.com/mod/item-descriptions).
