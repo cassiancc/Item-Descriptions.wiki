@@ -9,5 +9,5 @@ By default, all vanilla items are supported, but if you want to add more descrip
 
 ## For Datapackers
 - [Adding Descriptions to Items with Custom Model Data](https://github.com/cassiancc/Item-Descriptions/wiki/Custom-Model-Data) covers what to do to add Item Descriptions to items with [Custom Model Data](https://www.planetminecraft.com/forums/communities/texturing/new-1-14-custom-item-models-tuto-578834/).
-- [Adding Descriptions to Players](https://github.com/cassiancc/Item-Descriptions/wiki/Player-Descriptions) covers what to do to add Item Descriptions to Players.
-- [Adding Descriptions to Player Heads](https://github.com/cassiancc/Item-Descriptions/wiki/Player-Heads) covers what to do to add Item Descriptions to Player Heads.
+- [Adding Descriptions to Players](https://github.com/cassiancc/Item-Descriptions/wiki/Player-Descriptions) covers what to do to add Item Descriptions to specific Players.
+- [Adding Descriptions to Player Heads](https://github.com/cassiancc/Item-Descriptions/wiki/Player-Heads) covers what to do to add Item Descriptions to specific Player Heads.
