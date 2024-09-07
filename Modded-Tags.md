@@ -1,6 +1,3 @@
-> [!NOTE]
-> This wiki entry reflects content that will be present in Item Descriptions v1.10.
-
 By default, the mod provides descriptions for all Vanilla Minecraft tags as well as many Common tags. These descriptions are used when an exact match is not found (e.g. Oak Logs do not have a tooltip, so the Logs tag is used), and use a similar format to entities. To add a tooltip to a tag, just add the following entry to your mod or resource pack's language file (`en_us.json` for English U.S.).
 
 ```json
