@@ -3,7 +3,7 @@ Welcome to the wiki for Item Descriptions! This mod adds a unique description to
 By default, all vanilla items are supported, but if you want to add more descriptions to modded blocks, or get started with custom descriptions, this is where to be!
 
 ## For Modders
-- [Adding Descriptions to Modded Blocks](https://github.com/cassiancc/Item-Descriptions/wiki/Modded-Blocks) covers what to do to add support for Item Descriptions to your mod's blocks.
+- [Adding Descriptions to Modded Blocks/Items](https://github.com/cassiancc/Item-Descriptions/wiki/Modded-Blocks) covers what to do to add support for Item Descriptions to your mod's blocks and items.
 - [Adding Descriptions to Modded Tags](https://github.com/cassiancc/Item-Descriptions/wiki/Modded-Tags) covers what to do to add support for Item Descriptions to your mod's tags.
 - [Adding Descriptions to Modded Entities](https://github.com/cassiancc/Item-Descriptions/wiki/Modded-Tags) covers what to do to add support for Item Descriptions to your mod's entities.
 
