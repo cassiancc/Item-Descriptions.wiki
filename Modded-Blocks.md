@@ -1,3 +1,7 @@
+> [!NOTE]
+> An updated version of this page is available on the [Modded Minecraft Wiki.](https://moddedmc.wiki/en/project/item-descriptions/docs/Modded-Blocks)
+
+
 By default, the mod provides descriptions for all Vanilla Minecraft items - including supported April Fools versions, but it has been designed in a way that makes it extensible for use in modpacks. To add a tooltip to a block, just add the following entry to your mod or resource pack's language file (`en_us.json` for English U.S.).
 
 ```json
