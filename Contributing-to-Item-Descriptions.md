@@ -1,3 +1,6 @@
+> [!NOTE]
+> An updated version of this page is available on the [Modded Minecraft Wiki.](https://moddedmc.wiki/en/project/item-descriptions/docs/Contributing-to-Item-Descriptions)
+
 While the base Item Descriptions mod only intends to support blocks, items, tags, and entities that exist in vanilla Minecraft and the Fabric/NeoForge Common tags, additional mod support is encouraged! 
 
 ## Mod Developers
