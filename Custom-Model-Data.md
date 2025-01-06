@@ -1,4 +1,5 @@
-
+> [!NOTE]
+> An updated version of this page is available on the [Modded Minecraft Wiki.](https://moddedmc.wiki/en/project/item-descriptions/docs/Custom-Model-Data)
 
 Minecraft supports adding Custom Model Data to various blocks and items. It would look strange if these custom blocks had the same descriptions as normal blocks, so Item Descriptions supports custom descriptions for these items. The format differs depending on your version.
 
