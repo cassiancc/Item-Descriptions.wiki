@@ -1,3 +1,6 @@
+> [!NOTE]
+> An updated version of this page is available on the [Modded Minecraft Wiki.](https://moddedmc.wiki/en/project/item-descriptions/docs/Modded-Entities)
+
 By default, the mod provides descriptions for all Vanilla Minecraft entities as well, and uses a similar format to blocks. To add a tooltip to an entity, just add the following entry to your mod or resource pack's language file (`en_us.json` for English U.S.).
 
 ```json
